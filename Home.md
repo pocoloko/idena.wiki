@@ -2,7 +2,7 @@ Welcome to the idena wiki!
 
 
 `đđđđđđđđđđđđđđććććććććććććć
-ćkllljk
+ćkllljk`
 
 
-iiooiioiopipo`
+`iiooiioiopipo`
